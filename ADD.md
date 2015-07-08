@@ -1,6 +1,6 @@
 
  1.Objective:
-    too many choices, or no choices. People help you vote, or give you choices
+    too many choices, or no choice . People help you vote, or give you choices
     PickOne is an app that lets friends or people in the world to help you make a choice when you can't decide:
     which computer to buy, which clothes/shoes are more fit me. By doing polls to let your friends votes
 
@@ -15,7 +15,7 @@
     same some time to make decision, 
     they can choose public/private
     could send notification/msgs to friends, if they want to quick response// how to let other people go to that pages?
-    similar apps: which one, vote
+    similar apps: which one, vote, wishBone
 
 
  4.Technical:
