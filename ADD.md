@@ -42,3 +42,16 @@
    6. votes animation: 3 days
    8. category: 3 days
    7. design: 2 week
+
+
+1.tweet: when you can't decide something, you can post your question, let others to vote for you
+2.tweet: function:
+         1.post questions: fill in the title, add 2 pictures, you can choose to post public or private
+                           you can check the results, and also see more details: who votes, their choice, comments
+         2. Vote: choose one , see the results after vote
+         audience:
+         all the people
+   
+         3. business: add link to these pictures, so if other people like this stuff they can buy
+
+         
