@@ -53,4 +53,7 @@
          all the people
          3. business: add link to these pictures, so if other people like this stuff they can buy
 
+
+let people help you make decision by voting!
+
          
