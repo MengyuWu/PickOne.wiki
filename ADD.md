@@ -51,7 +51,6 @@
          2. Vote: choose one , see the results after vote
          audience:
          all the people
-   
          3. business: add link to these pictures, so if other people like this stuff they can buy
 
          
