@@ -1,5 +1,6 @@
 
  1.Objective:
+    too many choices, or no choices. People help you vote, or give you choices
     PickOne is an app that lets friends or people in the world to help you make a choice when you can't decide:
     which computer to buy, which clothes/shoes are more fit me. By doing polls to let your friends votes
 
